@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
-import academicIllustration from './assets/academic-illustration.png'
-import letterIcon from './assets/letter-icon.png'
-import footerLogo from './assets/footer-logo.png'
-import avatarBayonle from './assets/testimonial-bayonle.png'
-import avatarEniola from './assets/testimonial-eniola.png'
-import avatarDavid from './assets/testimonial-david.png'
+import academicIllustration from './assets/academic-illustration.webp'
+import letterIcon from './assets/letter-icon.webp'
+import footerLogo from './assets/footer-logo.webp'
+import avatarBayonle from './assets/testimonial-bayonle.webp'
+import avatarEniola from './assets/testimonial-eniola.webp'
+import avatarDavid from './assets/testimonial-david.webp'
 
 const HERO_IMAGE = 'https://www.figma.com/api/mcp/asset/729aab94-49d4-4869-b7a8-bf78fc7a6eeb'
 const RESULTS_IMAGE = 'https://www.figma.com/api/mcp/asset/1f9144fd-1659-48f1-87da-311968e83c9c'
@@ -241,7 +241,7 @@ export default function App() {
             <div className={`hero-nav ${isHeaderSticky ? 'hero-nav--sticky' : ''} ${isMenuOpen ? 'hero-nav--open' : ''}`}>
               <div className="hero-nav__frame">
                 <a className="hero-nav__brand" href="#top" aria-label="Ceedr home" onClick={closeMenu}>
-                  <img src={LOGO_IMAGE} alt="Ceedr" className="hero-nav__brand-image" />
+                  <img src={LOGO_IMAGE} alt="Ceedr" className="hero-nav__brand-image" fetchPriority="high" decoding="async" />
                 </a>
                 <div className="hero-nav__right">
                   <nav className="hero-nav__links" aria-label="Primary navigation">
@@ -284,7 +284,7 @@ export default function App() {
             <h1>
               It is not just what you have done, but how you{' '}
               <span className="hero-copy__icon" aria-hidden="true">
-                <img src={letterIcon} alt="" />
+                <img src={letterIcon} alt="" decoding="async" />
               </span>{' '}
               write it.
             </h1>
@@ -309,7 +309,7 @@ export default function App() {
           <div className="hero-showcase">
             <div className="hero-showcase__shadow hero-showcase__shadow--mint" />
             <div className="hero-showcase__shadow hero-showcase__shadow--dark" />
-            <img src={HERO_IMAGE} alt="Professional using a laptop for writing support" />
+            <img src={HERO_IMAGE} alt="Professional using a laptop for writing support" fetchPriority="high" decoding="async" />
           </div>
         </div>
       </header>
@@ -337,7 +337,7 @@ export default function App() {
                   </div>
                   {service.image ? (
                     <div className="service-card__art" aria-hidden="true">
-                      <img src={service.image} alt="" />
+                      <img src={service.image} alt="" loading="lazy" decoding="async" />
                     </div>
                   ) : null}
                 </article>
@@ -364,7 +364,7 @@ export default function App() {
                 </p>
               </div>
               <div className="results-card__image-wrap">
-                <img src={RESULTS_IMAGE} alt="Client success story visual" className="results-card__image" />
+                <img src={RESULTS_IMAGE} alt="Client success story visual" className="results-card__image" loading="lazy" decoding="async" />
               </div>
             </div>
           </div>
@@ -377,7 +377,7 @@ export default function App() {
               <h2>Receipts? We Have Plenty.<br />Read Them For Yourself.</h2>
               <div className="trustpilot-badge">
                 <span>4 stars on</span>
-                <img src={TRUSTPILOT_LOGO} alt="Trustpilot" />
+                <img src={TRUSTPILOT_LOGO} alt="Trustpilot" loading="lazy" decoding="async" />
               </div>
             </div>
             <div className="testimonial-grid">
@@ -390,7 +390,7 @@ export default function App() {
                   </div>
                   <p className="testimonial-card__quote">&ldquo;{item.quote}&rdquo;</p>
                   <div className="testimonial-card__person">
-                    <img className="testimonial-card__avatar" src={item.avatar} alt={item.name} />
+                    <img className="testimonial-card__avatar" src={item.avatar} alt={item.name} loading="lazy" decoding="async" />
                     <div>
                       <strong>{item.name}</strong>
                       <span>{item.role}</span>
@@ -434,7 +434,7 @@ export default function App() {
         <section className="section section--cta-band">
           <div className="cta-band">
             <div className="cta-band__image-wrap">
-              <img src={CTA_IMAGE} alt="Notebook and pencil ready for planning" className="cta-band__image" />
+              <img src={CTA_IMAGE} alt="Notebook and pencil ready for planning" className="cta-band__image" loading="lazy" decoding="async" />
             </div>
             <div className="cta-band__content">
               <h2>Let Us Turn Your Goals Into<br />Compelling Narratives</h2>
